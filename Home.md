@@ -13,3 +13,6 @@ logo 2 white
 logo white
 
 ![o2-logo_white](https://github.com/O2Testxx/TEST/assets/149163101/3e3fbb0a-9345-42a5-96fd-96e3238bd114)
+
+fasdf sd
+![telef-nica-rgb (kopie)](https://github.com/O2Testxx/TEST/assets/149163101/550f7720-e91d-4f06-86eb-caa4d4cb47de)
