@@ -7,3 +7,6 @@ Welcome to the TEST wiki!
 
 400
 ![o2-logo](https://github.com/O2Testxx/TEST/assets/149163101/0edcedc2-28ce-4065-8c07-12cd2b48b397)
+
+logo 2 white
+![o2_uk_logo_white_background_telefonica (kopie)](https://github.com/O2Testxx/TEST/assets/149163101/0a526cad-6a89-4332-85ed-18963d8bffa1)
