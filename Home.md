@@ -1,6 +1,7 @@
 Welcome to the TEST wiki!
 ![telef-nica-rgb](https://github.com/O2Testxx/TEST/assets/149163101/a8eeb16c-d539-422b-838d-3e446d3dd0ca)
 
+![obrázek](https://github.com/O2Testxx/TEST/assets/149163101/d41f2571-655a-4e13-a930-0874d87d0e3e)
 
 
 2logo
